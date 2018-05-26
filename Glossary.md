@@ -1,13 +1,12 @@
 # General Terminology
 ## Events
 + Error
-### Event Verbage
-#### Resources & Relations  
+### Resources & Relations  
 + Create
 + Gather
 + Update
 + Remove
-#### Constructs
+### Constructs
 + Compile
 + Request
 + Reshape
